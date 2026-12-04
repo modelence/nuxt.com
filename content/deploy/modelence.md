@@ -1,13 +1,13 @@
 ---
 title: Modelence
-description: 'Deploy your Nuxt Application to Modelence Cloud.'
+description: 'Deploy your Nuxt Application to Modelence.'
 logoSrc: '/assets/integrations/modelence.svg'
 category: Hosting
 nitroPreset: 'node-server'
 website: 'https://modelence.com/'
 ---
 
-Nuxt supports deploying on [Modelence Cloud](https://modelence.com/) with minimal configuration.
+Nuxt supports deploying on [Modelence](https://modelence.com/) with minimal configuration.
 
 ## Setup
 
@@ -38,5 +38,5 @@ Managed PostgreSQL, MongoDB and Redis can be added to the same file, and the dep
 ## Learn more
 
 ::read-more{to="https://docs.modelence.com/deploy/setup" target="_blank"}
-Head over to **Modelence documentation** to learn more about deploying to Modelence Cloud.
+Head over to **Modelence documentation** to learn more about deploying to Modelence.
 ::
